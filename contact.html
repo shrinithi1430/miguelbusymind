@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Miguel Busy Mind - Get in touch with our customer support team for inquiries and assistance.">
+  <title>Contact Us - Miguel Busy Mind</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <header>
+    <nav>
+      <div class="logo">🎨 Miguel Busy Mind</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="cart-icon" onclick="openModal('cartModal')">
+          🛒
+          <div class="cart-count" style="display: none;">0</div>
+        </div>
+        <button class="mobile-menu-btn">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero" style="padding: 4rem 0;">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Get in Touch 💬</h1>
+        <p style="font-size: 1.2rem;">We love hearing from you! Have questions? We're here to help.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CONTACT SECTION ==================== -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2" style="gap: 3rem; margin-bottom: 3rem;">
+        <!-- Contact Form -->
+        <div class="fade-in">
+          <h2>Send us a Message</h2>
+          <form style="margin-top: 2rem;">
+            <div class="form-group">
+              <label for="name">Your Name *</label>
+              <input type="text" id="name" name="name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address *</label>
+              <input type="email" id="email" name="email" required>
+            </div>
+
+            <div class="form-group">
+              <label for="phone">Phone Number (Optional)</label>
+              <input type="tel" id="phone" name="phone">
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject *</label>
+              <select id="subject" name="subject" required>
+                <option value="">Select a subject...</option>
+                <option value="inquiry">General Inquiry</option>
+                <option value="support">Customer Support</option>
+                <option value="feedback">Feedback</option>
+                <option value="wholesale">Wholesale/Bulk Orders</option>
+                <option value="partnership">Partnership Opportunity</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message *</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message →</button>
+          </form>
+        </div>
+
+        <!-- Contact Information -->
+        <div class="fade-in">
+          <h2>Contact Information</h2>
+
+          <div style="margin-top: 2rem;">
+            <div class="card" style="margin-bottom: 1.5rem;">
+              <div style="font-size: 2rem; margin-bottom: 1rem;">📧</div>
+              <h4>Email</h4>
+              <p style="margin-bottom: 0.5rem; color: var(--light-text);">General Inquiries:</p>
+              <a href="mailto:hello@miguelbusymind.com" style="color: var(--pastel-blue); font-weight: 600;">hello@miguelbusymind.com</a>
+              <p style="margin-top: 1rem; margin-bottom: 0.5rem; color: var(--light-text);">Support:</p>
+              <a href="mailto:support@miguelbusymind.com" style="color: var(--pastel-blue); font-weight: 600;">support@miguelbusymind.com</a>
+            </div>
+
+            <div class="card" style="margin-bottom: 1.5rem;">
+              <div style="font-size: 2rem; margin-bottom: 1rem;">📞</div>
+              <h4>Phone</h4>
+              <p style="color: var(--light-text);">Main Line: (555) 123-4567</p>
+              <p style="color: var(--light-text); margin-top: 0.5rem;">Customer Support: (555) 987-6543</p>
+              <p style="color: var(--light-text); margin-top: 0.5rem; font-size: 0.9rem;">Mon-Fri, 9:00 AM - 6:00 PM EST</p>
+            </div>
+
+            <div class="card" style="margin-bottom: 1.5rem;">
+              <div style="font-size: 2rem; margin-bottom: 1rem;">📍</div>
+              <h4>Address</h4>
+              <p style="color: var(--light-text);">Miguel Busy Mind Inc.</p>
+              <p style="color: var(--light-text);">123 Learning Lane</p>
+              <p style="color: var(--light-text);">Creative City, ST 12345</p>
+              <p style="color: var(--light-text);">United States</p>
+            </div>
+
+            <div class="card">
+              <div style="font-size: 2rem; margin-bottom: 1rem;">🕐</div>
+              <h4>Business Hours</h4>
+              <p style="color: var(--light-text); margin-bottom: 0.5rem;"><strong>Monday - Friday:</strong> 9:00 AM - 6:00 PM EST</p>
+              <p style="color: var(--light-text); margin-bottom: 0.5rem;"><strong>Saturday:</strong> 10:00 AM - 4:00 PM EST</p>
+              <p style="color: var(--light-text);"><strong>Sunday:</strong> Closed</p>
+            </div>
+          </div>
+
+          <!-- Social Media -->
+          <div style="margin-top: 2rem; padding-top: 2rem; border-top: 2px solid var(--light-gray);">
+            <h4>Follow Us</h4>
+            <p style="color: var(--light-text); margin-bottom: 1rem;">Connect with our community and stay updated!</p>
+            <div class="social-icons">
+              <a href="#" title="Facebook" style="background: var(--pastel-blue); color: white; font-size: 1.2rem;">f</a>
+              <a href="#" title="Instagram" style="background: var(--pastel-orange); color: white; font-size: 1.2rem;">📷</a>
+              <a href="#" title="Pinterest" style="background: var(--pastel-green); color: white; font-size: 1.2rem;">P</a>
+              <a href="#" title="YouTube" style="background: var(--pastel-blue); color: white; font-size: 1.2rem;">▶</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FAQ SECTION ==================== -->
+  <section class="section section-light">
+    <div class="container">
+      <h2 class="text-center">Frequently Asked Questions</h2>
+      <div class="grid grid-2" style="margin-top: 3rem;">
+        <div class="card fade-in">
+          <h4>How long does shipping take?</h4>
+          <p>Digital products are delivered instantly via email. Physical products typically ship within 2-3 business days, with delivery taking 5-10 business days depending on your location.</p>
+        </div>
+
+        <div class="card fade-in">
+          <h4>Do you offer returns or refunds?</h4>
+          <p>Yes! We offer a 30-day money-back guarantee on all physical products. Digital downloads cannot be returned but may be exchanged for other products of equal or lesser value.</p>
+        </div>
+
+        <div class="card fade-in">
+          <h4>Are your products eco-friendly?</h4>
+          <p>We're committed to sustainability! All our physical products use eco-friendly or recycled paper, and we offer soy-based ink printing options upon request.</p>
+        </div>
+
+        <div class="card fade-in">
+          <h4>Do you offer bulk or wholesale pricing?</h4>
+          <p>Absolutely! Schools, daycare centers, and teachers can request bulk discounts. Contact our wholesale team at wholesale@miguelbusymind.com for details.</p>
+        </div>
+
+        <div class="card fade-in">
+          <h4>Are the activities aligned with learning standards?</h4>
+          <p>Yes, our materials are developed with reference to Common Core and early childhood development standards. Activities are age-appropriate and educationally sound.</p>
+        </div>
+
+        <div class="card fade-in">
+          <h4>What age groups do your products cover?</h4>
+          <p>We create materials for ages 2-10. Each product is clearly labeled with the recommended age range to help you find the perfect fit for your child.</p>
+        </div>
+
+        <div class="card fade-in">
+          <h4>Can I print digital products multiple times?</h4>
+          <p>Yes! When you purchase digital products, you get a personal license to print multiple copies for your family or classroom. Please don't share files commercially.</p>
+        </div>
+
+        <div class="card fade-in">
+          <h4>Do you offer curriculum planning assistance?</h4>
+          <p>Absolutely! Contact our educational consultant team, and they can help create a personalized learning plan using our products for your specific needs.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="text-center">What Our Customers Say 💬</h2>
+      <div class="grid grid-3" style="margin-top: 3rem;">
+        <div class="testimonial fade-in">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"Their customer service is amazing! I had a question about digital products and they responded within an hour. So helpful and professional!"</p>
+          <p class="testimonial-author">Emma Thompson</p>
+        </div>
+
+        <div class="testimonial fade-in">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"I ordered physical books for my classroom and they arrived perfectly packaged. The quality is exceptional and students absolutely love them!"</p>
+          <p class="testimonial-author">Mr. Davis, Teacher</p>
+        </div>
+
+        <div class="testimonial fade-in">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"Fast shipping, beautiful packaging, and products that actually work. Miguel Busy Mind has become my go-to source for quality learning materials."</p>
+          <p class="testimonial-author">Rachel Chen</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MAP SECTION ==================== -->
+  <section class="section section-light">
+    <div class="container">
+      <h2 class="text-center">Visit Us 🗺️</h2>
+      <p class="text-center" style="color: var(--light-text); margin-bottom: 2rem;">
+        While we primarily operate online, we'd love to connect with you. Drop by our office or call during business hours!
+      </p>
+      <div style="width: 100%; height: 400px; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-medium);">
+        <iframe 
+          width="100%" 
+          height="100%" 
+          style="border: none;" 
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.1234567890!2d-74.0!3d40.7128!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNDDCsDQyJzQ2LjEiTiA3NMK0MDAnNDkuMiJX!5e0!3m2!1sen!2sus!4v1234567890"
+          allowfullscreen="" 
+          loading="lazy" 
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA SECTION ==================== -->
+  <section class="section" style="background: linear-gradient(135deg, rgba(167, 216, 255, 0.2), rgba(184, 242, 194, 0.2));">
+    <div class="container text-center">
+      <h2>Ready to Start Learning? 🚀</h2>
+      <p style="font-size: 1.1rem; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+        Browse our collection of screen-free learning materials and find the perfect products for your child.
+      </p>
+      <a href="products.html" class="btn btn-primary" style="font-size: 1.1rem;">Explore Products →</a>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>🎨 Miguel Busy Mind</h4>
+          <p style="color: rgba(255, 255, 255, 0.7);">Creating joyful, screen-free learning experiences for curious young minds worldwide.</p>
+          <div class="social-icons">
+            <a href="#" title="Facebook">f</a>
+            <a href="#" title="Instagram">📷</a>
+            <a href="#" title="Pinterest">P</a>
+            <a href="#" title="Twitter">𝕏</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Customer Support</h4>
+          <ul>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#shipping">Shipping Info</a></li>
+            <li><a href="#returns">Returns</a></li>
+            <li><a href="#privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Get in Touch</h4>
+          <p style="color: rgba(255, 255, 255, 0.7);">Email: hello@miguelbusymind.com</p>
+          <p style="color: rgba(255, 255, 255, 0.7);">Phone: (555) 123-4567</p>
+          <p style="color: rgba(255, 255, 255, 0.7);">Hours: Mon-Fri 9AM-6PM EST</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Miguel Busy Mind. All rights reserved. | <a href="#privacy">Privacy</a> | <a href="#terms">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CART MODAL ==================== -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>🛒 Shopping Cart</h3>
+        <button class="modal-close">✕</button>
+      </div>
+      <div id="cartItems" style="max-height: 300px; overflow-y: auto; margin-bottom: 1rem;">
+        <p style="text-align: center; color: var(--light-text);">Your cart is empty. <a href="products.html" style="color: var(--pastel-blue);">Start shopping!</a></p>
+      </div>
+      <div style="background: var(--light-gray); padding: 1rem; border-radius: 10px; margin-bottom: 1rem;">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+          <span>Subtotal:</span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <p style="font-size: 0.8rem; color: var(--light-text);">Shipping and taxes calculated at checkout.</p>
+      </div>
+      <button class="btn btn-primary" style="width: 100%; justify-content: center;">Proceed to Checkout →</button>
+      <button onclick="closeModal('cartModal')" class="btn btn-outline" style="width: 100%; justify-content: center; margin-top: 0.5rem;">Continue Shopping</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Miguel Busy Mind - Fun learning activity books for kids ages 2-10. Montessori-style printable materials for screen-free learning.">
+  <meta name="keywords" content="kids learning, activity books, Montessori, printable, educational materials">
+  <title>Miguel Busy Mind - Fun Learning Starts Here!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <header>
+    <nav>
+      <div class="logo">🎨 Miguel Busy Mind</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="cart-icon" onclick="openModal('cartModal')">
+          🛒
+          <div class="cart-count" style="display: none;">0</div>
+        </div>
+        <button class="mobile-menu-btn">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero">
+    <div class="floating-shape shape-1"></div>
+    <div class="floating-shape shape-2"></div>
+    <div class="floating-shape shape-3"></div>
+
+    <div class="container">
+      <div class="hero-content">
+        <h1>🚀 Fun Learning Starts Here! 🎉</h1>
+        <p>Discover printable activity books, Montessori-style materials, and screen-free learning resources designed for curious minds ages 2-10.</p>
+        <div class="hero-buttons">
+          <a href="products.html" class="btn btn-primary">🛍️ SHOP NOW!</a>
+          <a href="#categories" class="btn btn-secondary">📚 EXPLORE BOOKS</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FEATURED CATEGORIES ==================== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="text-center">Featured Categories</h2>
+      <p class="text-center" style="margin-bottom: 3rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+        Explore our carefully curated collection of learning materials to match your child's age and interests.
+      </p>
+
+      <div id="categories" class="category-grid">
+        <!-- Digital Downloads -->
+        <div class="category-card fade-in" style="background: linear-gradient(135deg, rgba(93, 173, 226, 0.15), rgba(93, 173, 226, 0.05)); border-left: 5px solid #5DADE2;">
+          <div class="category-image" style="font-size: 3.5rem; animation: pop 0.5s ease;">📥</div>
+          <div class="category-content">
+            <h3 style="color: #2E86C1;">🎯 Digital Downloads</h3>
+            <p>Instant access to printable activity books, worksheets, and learning guides. Get started immediately!</p>
+            <a href="products.html?category=digital" class="btn btn-primary" style="margin-top: 1rem; width: 100%;">Explore Now →</a>
+          </div>
+        </div>
+
+        <!-- Physical Products -->
+        <div class="category-card fade-in" style="background: linear-gradient(135deg, rgba(82, 190, 128, 0.15), rgba(82, 190, 128, 0.05)); border-left: 5px solid #52BE80;">
+          <div class="category-image" style="font-size: 3.5rem; animation: pop 0.5s ease 0.1s;">📦</div>
+          <div class="category-content">
+            <h3 style="color: #27AE60;">🎁 Physical Products</h3>
+            <p>Beautifully printed activity books shipped to your door. Premium quality materials for lasting fun.</p>
+            <a href="products.html?category=physical" class="btn btn-secondary" style="margin-top: 1rem; width: 100%;">Explore Now →</a>
+          </div>
+        </div>
+
+        <!-- Busy Books -->
+        <div class="category-card fade-in" style="background: linear-gradient(135deg, rgba(243, 156, 18, 0.15), rgba(243, 156, 18, 0.05)); border-left: 5px solid #F39C12;">
+          <div class="category-image" style="font-size: 3.5rem; animation: pop 0.5s ease 0.2s;">📖</div>
+          <div class="category-content">
+            <h3 style="color: #E67E22;">✨ Busy Books</h3>
+            <p>Interactive learning books packed with activities, stickers, and hands-on fun. Perfect for road trips!</p>
+            <a href="products.html?category=busybooks" class="btn btn-tertiary" style="margin-top: 1rem; width: 100%;">Explore Now →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BENEFITS SECTION ==================== -->
+  <section class="section section-light">
+    <div class="container">
+      <h2 class="text-center" style="color: #FF6B6B;">✨ Why Choose Miguel Busy Mind? ✨</h2>
+      <div class="grid grid-3" style="margin-top: 3rem;">
+        <div class="feature-item" style="background: linear-gradient(135deg, rgba(93, 173, 226, 0.1), rgba(93, 173, 226, 0.05)); padding: 2rem; border-radius: 15px; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 12px 30px rgba(93, 173, 226, 0.2)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';">
+          <div class="feature-icon" style="font-size: 2.5rem; margin-bottom: 1rem;">📱</div>
+          <h4 style="color: #2E86C1;">Screen-Free Learning</h4>
+          <p>Our carefully designed printable materials encourage real-world interaction and reduce screen time while keeping kids engaged and happy.</p>
+        </div>
+
+        <div class="feature-item" style="background: linear-gradient(135deg, rgba(82, 190, 128, 0.1), rgba(82, 190, 128, 0.05)); padding: 2rem; border-radius: 15px; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 12px 30px rgba(82, 190, 128, 0.2)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';">
+          <div class="feature-icon" style="font-size: 2.5rem; margin-bottom: 1rem;">🎯</div>
+          <h4 style="color: #27AE60;">Montessori-Inspired</h4>
+          <p>Based on proven Montessori principles, our activities foster independence, concentration, and a love for learning naturally.</p>
+        </div>
+
+        <div class="feature-item" style="background: linear-gradient(135deg, rgba(243, 156, 18, 0.1), rgba(243, 156, 18, 0.05)); padding: 2rem; border-radius: 15px; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 12px 30px rgba(243, 156, 18, 0.2)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';">
+          <div class="feature-icon" style="font-size: 2.5rem; margin-bottom: 1rem;">🎨</div>
+          <h4 style="color: #E67E22;">Beautifully Designed</h4>
+          <p>Colorful, engaging illustrations created by education experts. Each activity is thoughtfully crafted to delight and educate.</p>
+        </div>
+
+        <div class="feature-item" style="background: linear-gradient(135deg, rgba(255, 107, 107, 0.1), rgba(255, 107, 107, 0.05)); padding: 2rem; border-radius: 15px; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 12px 30px rgba(255, 107, 107, 0.2)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';">
+          <div class="feature-icon" style="font-size: 2.5rem; margin-bottom: 1rem;">👨‍👩‍👧</div>
+          <h4 style="color: #FF6B6B;">For Ages 2-10</h4>
+          <p>From toddlers to pre-teens, we have age-appropriate materials that grow with your child's development and learning needs.</p>
+        </div>
+
+        <div class="feature-item" style="background: linear-gradient(135deg, rgba(218, 112, 214, 0.1), rgba(218, 112, 214, 0.05)); padding: 2rem; border-radius: 15px; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 12px 30px rgba(218, 112, 214, 0.2)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';">
+          <div class="feature-icon" style="font-size: 2.5rem; margin-bottom: 1rem;">✅</div>
+          <h4 style="color: #DA70D6;">Quality Guaranteed</h4>
+          <p>High-quality materials, eco-friendly printing options, and rigorous quality checks ensure the best experience for your family.</p>
+        </div>
+
+        <div class="feature-item" style="background: linear-gradient(135deg, rgba(255, 215, 0, 0.1), rgba(255, 215, 0, 0.05)); padding: 2rem; border-radius: 15px; transition: all 0.3s ease;" onmouseover="this.style.transform='translateY(-8px)'; this.style.boxShadow='0 12px 30px rgba(255, 215, 0, 0.2)';" onmouseout="this.style.transform='translateY(0)'; this.style.boxShadow='none';">
+          <div class="feature-icon" style="font-size: 2.5rem; margin-bottom: 1rem;">🚀</div>
+          <h4 style="color: #FFD700;">Fast & Easy</h4>
+          <p>Instant digital downloads or quick shipping. Start learning immediately with our hassle-free ordering and delivery.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BEST SELLERS ==================== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="text-center" style="animation: bounce 1s ease-in-out;">🌟 BEST SELLERS 🌟</h2>
+      <p class="text-center" style="margin-bottom: 3rem; max-width: 600px; margin-left: auto; margin-right: auto; font-size: 1.1rem; font-weight: 600;">
+        Parents and teachers LOVE these fan favorites! Check out what's trending and join thousands of happy families! 🎉
+      </p>
+
+      <div class="grid grid-4">
+        <!-- Product 1 -->
+        <div class="card fade-in" data-product-id="bs-001" data-searchable>
+          <div class="card-image" style="font-size: 5rem;">📚</div>
+          <h4 class="card-title">Alphabet Adventure</h4>
+          <p class="card-description">Interactive alphabet learning with fun activities and colorful illustrations for ages 3-5.</p>
+          <div class="card-footer">
+            <span class="card-price">$9.99</span>
+            <div class="card-action">
+              <button class="btn btn-primary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="card fade-in" data-product-id="bs-002" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, #5DADE2, #52BE80); font-size: 5rem;">🔢</div>
+          <h4 class="card-title">Number Explorer</h4>
+          <p class="card-description">Numbers 1-20 with counting activities, dot-to-dot, and fun math challenges for ages 4-6.</p>
+          <div class="card-footer">
+            <span class="card-price">$12.99</span>
+            <div class="card-action">
+              <button class="btn btn-secondary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="card fade-in" data-product-id="bs-003" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, #F39C12, #52BE80); font-size: 5rem;">✏️</div>
+          <h4 class="card-title">Fine Motor Skills Pack</h4>
+          <p class="card-description">Tracing, cutting, and fine motor activities to build confidence and hand coordination for ages 2-4.</p>
+          <div class="card-footer">
+            <span class="card-price">$14.99</span>
+            <div class="card-action">
+              <button class="btn btn-tertiary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="card fade-in" data-product-id="bs-004" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, #5DADE2, #F39C12); font-size: 5rem;">🌍</div>
+          <h4 class="card-title">World Explorer</h4>
+          <p class="card-description">Learn about countries, cultures, and geography through fun activities and colorful maps for ages 6-10.</p>
+          <div class="card-footer">
+            <span class="card-price">$16.99</span>
+            <div class="card-action">
+              <button class="btn btn-primary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 3rem;">
+        <a href="products.html" class="btn btn-secondary">View All Products →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="section section-light">
+    <div class="container">
+      <h2 class="text-center" style="color: #DA70D6;">💬 What Parents & Teachers Say 💬</h2>
+      <div class="grid grid-3" style="margin-top: 3rem;">
+        <div class="testimonial fade-in" style="padding: 2rem; background: white; border-radius: 15px; box-shadow: 0 6px 20px rgba(0,0,0,0.08); border-left: 5px solid #FF6B6B;">
+          <div class="stars" style="font-size: 1.3rem; margin-bottom: 1rem;">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text" style="font-weight: 600; margin-bottom: 1rem;">"My kids absolutely LOVE these activity books! They're engaged for hours, and I love knowing they're learning without screens. Best purchase ever! 🎉"</p>
+          <p class="testimonial-author" style="font-weight: 700; color: #FF6B6B;">💝 Sarah Martinez</p>
+        </div>
+
+        <div class="testimonial fade-in" style="padding: 2rem; background: white; border-radius: 15px; box-shadow: 0 6px 20px rgba(0,0,0,0.08); border-left: 5px solid #52BE80;">
+          <div class="stars" style="font-size: 1.3rem; margin-bottom: 1rem;">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text" style="font-weight: 600; margin-bottom: 1rem;">"As a teacher, I use Miguel Busy Mind materials in my classroom. The quality is exceptional, and students are genuinely excited about the activities! 🌟"</p>
+          <p class="testimonial-author" style="font-weight: 700; color: #52BE80;">👩‍🏫 Ms. Jennifer Lee</p>
+        </div>
+
+        <div class="testimonial fade-in" style="padding: 2rem; background: white; border-radius: 15px; box-shadow: 0 6px 20px rgba(0,0,0,0.08); border-left: 5px solid #F39C12;">
+          <div class="stars" style="font-size: 1.3rem; margin-bottom: 1rem;">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text" style="font-weight: 600; margin-bottom: 1rem;">"The Montessori approach really resonates with how my daughter learns. These books help her develop independence and confidence. Highly recommended! ✨"</p>
+          <p class="testimonial-author" style="font-weight: 700; color: #F39C12;">👨‍👩‍👧 Amanda & David Chen</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA SECTION ==================== -->
+  <section class="section" style="background: linear-gradient(135deg, rgba(93, 173, 226, 0.2), rgba(82, 190, 128, 0.2), rgba(243, 156, 18, 0.2));">
+    <div class="container text-center">
+      <h2 style="animation: bounce 1s ease-in-out;">🎉 Ready for the Learning Adventure? 🎯</h2>
+      <p style="font-size: 1.15rem; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto; font-weight: 600;">
+        Join THOUSANDS of families discovering the joy of screen-free, engaging learning with Miguel Busy Mind! Start your journey TODAY! 🚀
+      </p>
+      <a href="products.html" class="btn btn-primary" style="font-size: 1.15rem; padding: 1.1rem 2.5rem;">🛍️ EXPLORE OUR COLLECTION →</a>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>🎨 Miguel Busy Mind</h4>
+          <p style="color: rgba(255, 255, 255, 0.7);">Creating joyful, screen-free learning experiences for curious young minds worldwide.</p>
+          <div class="social-icons">
+            <a href="#" title="Facebook">f</a>
+            <a href="#" title="Instagram">📷</a>
+            <a href="#" title="Pinterest">P</a>
+            <a href="#" title="Twitter">𝕏</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Customer Support</h4>
+          <ul>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#shipping">Shipping Info</a></li>
+            <li><a href="#returns">Returns</a></li>
+            <li><a href="#privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Get in Touch</h4>
+          <p style="color: rgba(255, 255, 255, 0.7);">Email: hello@miguelbusy mind.com</p>
+          <p style="color: rgba(255, 255, 255, 0.7);">Phone: (555) 123-4567</p>
+          <p style="color: rgba(255, 255, 255, 0.7);">Hours: Mon-Fri 9AM-6PM EST</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Miguel Busy Mind. All rights reserved. | <a href="#privacy">Privacy</a> | <a href="#terms">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CART MODAL ==================== -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>🛒 Shopping Cart</h3>
+        <button class="modal-close">✕</button>
+      </div>
+      <div id="cartItems" style="max-height: 300px; overflow-y: auto; margin-bottom: 1rem;">
+        <p style="text-align: center; color: var(--light-text);">Your cart is empty. <a href="products.html" style="color: var(--pastel-blue);">Start shopping!</a></p>
+      </div>
+      <div style="background: var(--light-gray); padding: 1rem; border-radius: 10px; margin-bottom: 1rem;">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+          <span>Subtotal:</span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <p style="font-size: 0.8rem; color: var(--light-text);">Shipping and taxes calculated at checkout.</p>
+      </div>
+      <button class="btn btn-primary" style="width: 100%; justify-content: center;">Proceed to Checkout →</button>
+      <button onclick="closeModal('cartModal')" class="btn btn-outline" style="width: 100%; justify-content: center; margin-top: 0.5rem;">Continue Shopping</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

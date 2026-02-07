@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop Miguel Busy Mind's collection of learning activity books, digital downloads, and busy books for kids ages 2-10.">
+  <title>Products - Miguel Busy Mind</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <header>
+    <nav>
+      <div class="logo">🎨 Miguel Busy Mind</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="cart-icon" onclick="openModal('cartModal')">
+          🛒
+          <div class="cart-count" style="display: none;">0</div>
+        </div>
+        <button class="mobile-menu-btn">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero" style="padding: 3rem 0;">
+    <div class="container">
+      <div class="hero-content">
+        <h1>Our Products 📚</h1>
+        <p>Discover our carefully curated collection of learning materials for kids ages 2-10.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== PRODUCTS SECTION ==================== -->
+  <section class="section">
+    <div class="container">
+      <!-- Search Bar -->
+      <div style="margin-bottom: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+        <input type="text" class="search-input" placeholder="🔍 Search products..." style="flex: 1; min-width: 200px; padding: 0.8rem 1rem; border: 2px solid var(--light-gray); border-radius: 50px; font-family: inherit; font-size: 1rem;">
+        
+        <select class="sort-select" style="padding: 0.8rem 1rem; border: 2px solid var(--light-gray); border-radius: 50px; font-family: inherit; font-size: 1rem;">
+          <option value="default">Sort by: Featured</option>
+          <option value="price-low">Price: Low to High</option>
+          <option value="price-high">Price: High to Low</option>
+          <option value="name-asc">Name: A-Z</option>
+          <option value="name-desc">Name: Z-A</option>
+        </select>
+      </div>
+
+      <!-- Category Filters -->
+      <div style="margin-bottom: 2rem; display: flex; gap: 1rem; flex-wrap: wrap;">
+        <button class="filter-btn btn btn-primary active" data-category="all">All Products</button>
+        <button class="filter-btn btn btn-secondary" data-category="digital">Digital Downloads</button>
+        <button class="filter-btn btn btn-tertiary" data-category="physical">Physical Products</button>
+        <button class="filter-btn btn" style="background: linear-gradient(135deg, #D4A5FF, #F0A6CA); color: white; border: none;" data-category="busybooks">Busy Books</button>
+      </div>
+
+      <!-- Products Grid -->
+      <div class="products-grid grid grid-4">
+        <!-- ==================== DIGITAL DOWNLOADS (10+) ==================== -->
+        
+        <!-- Digital 1 -->
+        <div class="card fade-in" data-product-id="digi-001" data-category="digital" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-blue), var(--pastel-green));">📥</div>
+          <h4 class="card-title">Alphabet Adventure Bundle</h4>
+          <p class="card-description">Complete alphabet learning pack with tracing, recognition, and fun activities. Ages 3-5.</p>
+          <div class="card-footer">
+            <span class="card-price">$9.99</span>
+            <div class="card-action">
+              <button class="btn btn-primary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Digital 2 -->
+        <div class="card fade-in" data-product-id="digi-002" data-category="digital" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-green), var(--pastel-orange));">🔢</div>
+          <h4 class="card-title">Number Explorer 1-20</h4>
+          <p class="card-description">Numbers, counting, and math fundamentals with engaging worksheets. Ages 4-6.</p>
+          <div class="card-footer">
+            <span class="card-price">$12.99</span>
+            <div class="card-action">
+              <button class="btn btn-secondary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Digital 3 -->
+        <div class="card fade-in" data-product-id="digi-003" data-category="digital" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-orange), var(--pastel-blue));">✏️</div>
+          <h4 class="card-title">Fine Motor Skills Pack</h4>
+          <p class="card-description">Tracing, cutting lines, and pre-writing activities. Perfect for ages 2-4.</p>
+          <div class="card-footer">
+            <span class="card-price">$8.99</span>
+            <div class="card-action">
+              <button class="btn btn-tertiary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Digital 4 -->
+        <div class="card fade-in" data-product-id="digi-004" data-category="digital" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, #D4A5FF, var(--pastel-green));">🌈</div>
+          <h4 class="card-title">Colors & Shapes Mastery</h4>
+          <p class="card-description">Learn colors and shapes through 30+ fun activities and games. Ages 3-5.</p>
+          <div class="card-footer">
+            <span class="card-price">$10.99</span>
+            <div class="card-action">
+              <button class="btn btn-primary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Digital 5 -->
+        <div class="card fade-in" data-product-id="digi-005" data-category="digital" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-blue), #D4A5FF);">🌍</div>
+          <h4 class="card-title">World Geography for Kids</h4>
+          <p class="card-description">Learn about continents, countries, cultures, and landmarks. Ages 6-10.</p>
+          <div class="card-footer">
+            <span class="card-price">$14.99</span>
+            <div class="card-action">
+              <button class="btn btn-secondary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Digital 6 -->
+        <div class="card fade-in" data-product-id="digi-006" data-category="digital" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-green), #F0A6CA);">🌱</div>
+          <h4 class="card-title">Science Discovery Pack</h4>
+          <p class="card-description">Explore nature, animals, plants, and basic scientific concepts. Ages 5-8.</p>
+          <div class="card-footer">
+            <span class="card-price">$13.99</span>
+            <div class="card-action">
+              <button class="btn btn-tertiary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Digital 7 -->
+        <div class="card fade-in" data-product-id="digi-007" data-category="digital" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-orange), #D4A5FF);">🎵</div>
+          <h4 class="card-title">Phonics & Reading Prep</h4>
+          <p class="card-description">Sound recognition, rhyming, and early reading skills. Ages 4-7.</p>
+          <div class="card-footer">
+            <span class="card-price">$11.99</span>
+            <div class="card-action">
+              <button class="btn btn-primary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Digital 8 -->
+        <div class="card fade-in" data-product-id="digi-008" data-category="digital" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, #F0A6CA, var(--pastel-blue));">🍎</div>
+          <h4 class="card-title">Nutrition & Health Habits</h4>
+          <p class="card-description">Learn about healthy foods and daily health practices through fun activities. Ages 4-8.</p>
+          <div class="card-footer">
+            <span class="card-price">$10.99</span>
+            <div class="card-action">
+              <button class="btn btn-secondary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Digital 9 -->
+        <div class="card fade-in" data-product-id="digi-009" data-category="digital" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-green), var(--pastel-orange));">🎨</div>
+          <h4 class="card-title">Art & Creativity Workbook</h4>
+          <p class="card-description">Guided drawing, painting, and creative projects. All ages 3+.</p>
+          <div class="card-footer">
+            <span class="card-price">$9.99</span>
+            <div class="card-action">
+              <button class="btn btn-tertiary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Digital 10 -->
+        <div class="card fade-in" data-product-id="digi-010" data-category="digital" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-blue), #D4A5FF);">🧩</div>
+          <h4 class="card-title">Logic & Problem Solving</h4>
+          <p class="card-description">Puzzles, mazes, and critical thinking activities. Ages 5-10.</p>
+          <div class="card-footer">
+            <span class="card-price">$12.99</span>
+            <div class="card-action">
+              <button class="btn btn-primary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================== PHYSICAL PRODUCTS (10+) ==================== -->
+
+        <!-- Physical 1 -->
+        <div class="card fade-in" data-product-id="phys-001" data-category="physical" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-orange), var(--pastel-green));">📚</div>
+          <h4 class="card-title">Alphabet Adventure - Hardcover</h4>
+          <p class="card-description">Professionally printed hardcover alphabet book with stickers. Premium quality. Ages 3-5.</p>
+          <div class="card-footer">
+            <span class="card-price">$24.99</span>
+            <div class="card-action">
+              <button class="btn btn-secondary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Physical 2 -->
+        <div class="card fade-in" data-product-id="phys-002" data-category="physical" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, #F0A6CA, var(--pastel-blue));">📖</div>
+          <h4 class="card-title">Number Explorer - Workbook</h4>
+          <p class="card-description">Printed workbook with dry-erase pages for reusable learning. Ages 4-6.</p>
+          <div class="card-footer">
+            <span class="card-price">$26.99</span>
+            <div class="card-action">
+              <button class="btn btn-tertiary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Physical 3 -->
+        <div class="card fade-in" data-product-id="phys-003" data-category="physical" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-green), #D4A5FF);">📕</div>
+          <h4 class="card-title">Fine Motor Skills Collection</h4>
+          <p class="card-description">Spiral-bound book with progressive activities from tracing to writing. Ages 2-4.</p>
+          <div class="card-footer">
+            <span class="card-price">$22.99</span>
+            <div class="card-action">
+              <button class="btn btn-primary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Physical 4 -->
+        <div class="card fade-in" data-product-id="phys-004" data-category="physical" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-blue), var(--pastel-orange));">📘</div>
+          <h4 class="card-title">Colors & Shapes - Interactive</h4>
+          <p class="card-description">Laminated pages with erasable markers for hands-on learning fun. Ages 3-5.</p>
+          <div class="card-footer">
+            <span class="card-price">$28.99</span>
+            <div class="card-action">
+              <button class="btn btn-secondary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Physical 5 -->
+        <div class="card fade-in" data-product-id="phys-005" data-category="physical" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, #D4A5FF, var(--pastel-green));">📙</div>
+          <h4 class="card-title">World Geography Explorer</h4>
+          <p class="card-description">Beautiful map illustrations and stickers. Eco-friendly paper and inks. Ages 6-10.</p>
+          <div class="card-footer">
+            <span class="card-price">$29.99</span>
+            <div class="card-action">
+              <button class="btn btn-tertiary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Physical 6 -->
+        <div class="card fade-in" data-product-id="phys-006" data-category="physical" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-orange), #F0A6CA);">📗</div>
+          <h4 class="card-title">Science Discovery Journal</h4>
+          <p class="card-description">Observation journal with activity prompts and nature stickers. Ages 5-8.</p>
+          <div class="card-footer">
+            <span class="card-price">$25.99</span>
+            <div class="card-action">
+              <button class="btn btn-primary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Physical 7 -->
+        <div class="card fade-in" data-product-id="phys-007" data-category="physical" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-green), var(--pastel-blue));">📔</div>
+          <h4 class="card-title">Phonics & Reading Helper</h4>
+          <p class="card-description">Letter sounds and early reading with interactive page flaps. Ages 4-7.</p>
+          <div class="card-footer">
+            <span class="card-price">$27.99</span>
+            <div class="card-action">
+              <button class="btn btn-secondary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Physical 8 -->
+        <div class="card fade-in" data-product-id="phys-008" data-category="physical" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, #D4A5FF, var(--pastel-orange));">📓</div>
+          <h4 class="card-title">Nutrition Guide for Kids</h4>
+          <p class="card-description">Fun food journey with recipes and healthy habit tracking. Ages 4-8.</p>
+          <div class="card-footer">
+            <span class="card-price">$23.99</span>
+            <div class="card-action">
+              <button class="btn btn-tertiary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Physical 9 -->
+        <div class="card fade-in" data-product-id="phys-009" data-category="physical" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-blue), #F0A6CA);">📕</div>
+          <h4 class="card-title">Art & Creativity Studio</h4>
+          <p class="card-description">Premium hardcover with blank pages and guided projects. All ages 3+.</p>
+          <div class="card-footer">
+            <span class="card-price">$24.99</span>
+            <div class="card-action">
+              <button class="btn btn-primary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Physical 10 -->
+        <div class="card fade-in" data-product-id="phys-010" data-category="physical" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-green), var(--pastel-orange));">📖</div>
+          <h4 class="card-title">Logic Puzzles Challenge</h4>
+          <p class="card-description">Spiral-bound with progressive puzzles and mazes. Ages 5-10.</p>
+          <div class="card-footer">
+            <span class="card-price">$26.99</span>
+            <div class="card-action">
+              <button class="btn btn-secondary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==================== BUSY BOOKS (8+) ==================== -->
+
+        <!-- Busy Book 1 -->
+        <div class="card fade-in" data-product-id="busy-001" data-category="busybooks" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-blue), #D4A5FF);">📓</div>
+          <h4 class="card-title">Travel Busy Book</h4>
+          <p class="card-description">Compact, portable activities perfect for car trips and flights. Ages 3-6.</p>
+          <div class="card-footer">
+            <span class="card-price">$18.99</span>
+            <div class="card-action">
+              <button class="btn btn-tertiary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Busy Book 2 -->
+        <div class="card fade-in" data-product-id="busy-002" data-category="busybooks" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-green), var(--pastel-orange));">🎒</div>
+          <h4 class="card-title">Ultimate Activity Busy Book</h4>
+          <p class="card-description">200+ activities including stickers, mazes, drawing, and games. Ages 4-8.</p>
+          <div class="card-footer">
+            <span class="card-price">$34.99</span>
+            <div class="card-action">
+              <button class="btn btn-primary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Busy Book 3 -->
+        <div class="card fade-in" data-product-id="busy-003" data-category="busybooks" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, #F0A6CA, var(--pastel-blue));">🎨</div>
+          <h4 class="card-title">Creative Arts Busy Book</h4>
+          <p class="card-description">Stickers, coloring, and creative activities with high-quality illustrations. Ages 3-7.</p>
+          <div class="card-footer">
+            <span class="card-price">$22.99</span>
+            <div class="card-action">
+              <button class="btn btn-secondary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Busy Book 4 -->
+        <div class="card fade-in" data-product-id="busy-004" data-category="busybooks" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-orange), #D4A5FF);">🧩</div>
+          <h4 class="card-title">Brain Teasers Busy Book</h4>
+          <p class="card-description">Puzzles, riddles, and logic games for growing minds. Ages 6-10.</p>
+          <div class="card-footer">
+            <span class="card-price">$25.99</span>
+            <div class="card-action">
+              <button class="btn btn-tertiary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Busy Book 5 -->
+        <div class="card fade-in" data-product-id="busy-005" data-category="busybooks" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-blue), var(--pastel-green));">🌈</div>
+          <h4 class="card-title">Rainbow Sticker Busy Book</h4>
+          <p class="card-description">1000+ colorful stickers and reusable scenes. Ages 2-6.</p>
+          <div class="card-footer">
+            <span class="card-price">$19.99</span>
+            <div class="card-action">
+              <button class="btn btn-primary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Busy Book 6 -->
+        <div class="card fade-in" data-product-id="busy-006" data-category="busybooks" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-green), #F0A6CA);">🐾</div>
+          <h4 class="card-title">Animal Adventure Busy Book</h4>
+          <p class="card-description">Learn about animals with activities, stickers, and fun facts. Ages 3-7.</p>
+          <div class="card-footer">
+            <span class="card-price">$21.99</span>
+            <div class="card-action">
+              <button class="btn btn-secondary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Busy Book 7 -->
+        <div class="card fade-in" data-product-id="busy-007" data-category="busybooks" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, var(--pastel-orange), var(--pastel-blue));">🚀</div>
+          <h4 class="card-title">Space Explorer Busy Book</h4>
+          <p class="card-description">Discover planets, stars, and space adventures. Ages 5-9.</p>
+          <div class="card-footer">
+            <span class="card-price">$23.99</span>
+            <div class="card-action">
+              <button class="btn btn-tertiary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Busy Book 8 -->
+        <div class="card fade-in" data-product-id="busy-008" data-category="busybooks" data-searchable>
+          <div class="card-image" style="background: linear-gradient(135deg, #D4A5FF, var(--pastel-orange));">🏰</div>
+          <h4 class="card-title">Fairy Tale Busy Book</h4>
+          <p class="card-description">Stories, activities, and adventures in magical kingdoms. Ages 4-8.</p>
+          <div class="card-footer">
+            <span class="card-price">$24.99</span>
+            <div class="card-action">
+              <button class="btn btn-primary btn-add-cart">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 3rem;">
+        <p style="color: var(--light-text); font-size: 1rem;">Showing 28 products</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BENEFITS REMINDER ==================== -->
+  <section class="section section-light">
+    <div class="container text-center">
+      <h3>Why Our Products Are Special</h3>
+      <div class="grid grid-3" style="margin-top: 2rem;">
+        <div>
+          <div style="font-size: 2rem; margin-bottom: 0.5rem;">📱</div>
+          <h4>Screen-Free</h4>
+          <p style="font-size: 0.9rem;">Hands-on learning without devices.</p>
+        </div>
+        <div>
+          <div style="font-size: 2rem; margin-bottom: 0.5rem;">🎯</div>
+          <h4>Research-Based</h4>
+          <p style="font-size: 0.9rem;">Developed by education experts.</p>
+        </div>
+        <div>
+          <div style="font-size: 2rem; margin-bottom: 0.5rem;">✨</div>
+          <h4>High Quality</h4>
+          <p style="font-size: 0.9rem;">Premium materials and printing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>🎨 Miguel Busy Mind</h4>
+          <p style="color: rgba(255, 255, 255, 0.7);">Creating joyful, screen-free learning experiences for curious young minds worldwide.</p>
+          <div class="social-icons">
+            <a href="#" title="Facebook">f</a>
+            <a href="#" title="Instagram">📷</a>
+            <a href="#" title="Pinterest">P</a>
+            <a href="#" title="Twitter">𝕏</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Customer Support</h4>
+          <ul>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#shipping">Shipping Info</a></li>
+            <li><a href="#returns">Returns</a></li>
+            <li><a href="#privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Get in Touch</h4>
+          <p style="color: rgba(255, 255, 255, 0.7);">Email: hello@miguelbusymind.com</p>
+          <p style="color: rgba(255, 255, 255, 0.7);">Phone: (555) 123-4567</p>
+          <p style="color: rgba(255, 255, 255, 0.7);">Hours: Mon-Fri 9AM-6PM EST</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Miguel Busy Mind. All rights reserved. | <a href="#privacy">Privacy</a> | <a href="#terms">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CART MODAL ==================== -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>🛒 Shopping Cart</h3>
+        <button class="modal-close">✕</button>
+      </div>
+      <div id="cartItems" style="max-height: 300px; overflow-y: auto; margin-bottom: 1rem;">
+        <p style="text-align: center; color: var(--light-text);">Your cart is empty. <a href="products.html" style="color: var(--pastel-blue);">Start shopping!</a></p>
+      </div>
+      <div style="background: var(--light-gray); padding: 1rem; border-radius: 10px; margin-bottom: 1rem;">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+          <span>Subtotal:</span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <p style="font-size: 0.8rem; color: var(--light-text);">Shipping and taxes calculated at checkout.</p>
+      </div>
+      <button class="btn btn-primary" style="width: 100%; justify-content: center;">Proceed to Checkout →</button>
+      <button onclick="closeModal('cartModal')" class="btn btn-outline" style="width: 100%; justify-content: center; margin-top: 0.5rem;">Continue Shopping</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn about Miguel Busy Mind's mission to create engaging, screen-free learning materials for children.">
+  <title>About Us - Miguel Busy Mind</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700;800&family=Nunito:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- ==================== HEADER & NAVIGATION ==================== -->
+  <header>
+    <nav>
+      <div class="logo">🎨 Miguel Busy Mind</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <div class="nav-right">
+        <div class="cart-icon" onclick="openModal('cartModal')">
+          🛒
+          <div class="cart-count" style="display: none;">0</div>
+        </div>
+        <button class="mobile-menu-btn">☰</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ==================== HERO SECTION ==================== -->
+  <section class="hero" style="padding: 4rem 0;">
+    <div class="container">
+      <div class="hero-content">
+        <h1>About Miguel Busy Mind 🌟</h1>
+        <p style="font-size: 1.2rem;">Our mission is to ignite curiosity and foster a lifelong love of learning in children through thoughtfully designed, screen-free activities.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== BRAND STORY ==================== -->
+  <section class="section">
+    <div class="container">
+      <div class="grid grid-2" style="align-items: center; gap: 3rem;">
+        <div class="fade-in">
+          <h2>Our Story 📖</h2>
+          <p>Miguel Busy Mind was born from a simple observation: children thrive when they're engaged in meaningful, hands-on activities. Our founder, inspired by Montessori education principles and years of working with families, created Miguel Busy Mind to provide parents and teachers with high-quality, beautifully designed learning materials.</p>
+          <p>What started as a passion project has grown into a trusted resource for families worldwide who believe in screen-free, joyful learning. We're proud to support over 50,000 families in their educational journey.</p>
+          <p>Today, Miguel Busy Mind continues to grow, with new products launching regularly and an ever-expanding community of educators and parents committed to nurturing curious, confident learners.</p>
+        </div>
+
+        <div class="fade-in" style="text-align: center;">
+          <div style="width: 100%; height: 300px; background: linear-gradient(135deg, var(--pastel-blue), var(--pastel-green)); border-radius: 20px; display: flex; align-items: center; justify-content: center; font-size: 5rem;">
+            📚
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MISSION & VISION ==================== -->
+  <section class="section section-light">
+    <div class="container">
+      <h2 class="text-center">Our Mission & Values</h2>
+      <div class="grid grid-2" style="margin-top: 3rem;">
+        <div class="card fade-in">
+          <div style="font-size: 3rem; margin-bottom: 1rem; text-align: center;">🎯</div>
+          <h3 style="text-align: center;">Our Mission</h3>
+          <p>To empower parents, teachers, and children with thoughtfully designed, engaging learning materials that foster curiosity, confidence, and a genuine love of learning—without screens.</p>
+        </div>
+
+        <div class="card fade-in">
+          <div style="font-size: 3rem; margin-bottom: 1rem; text-align: center;">💫</div>
+          <h3 style="text-align: center;">Our Vision</h3>
+          <p>A world where every child has access to high-quality, joyful learning experiences that celebrate their unique development and nurture their natural curiosity.</p>
+        </div>
+      </div>
+
+      <h3 style="text-align: center; margin-top: 3rem; margin-bottom: 2rem;">Core Values</h3>
+      <div class="grid grid-3">
+        <div class="feature-item fade-in">
+          <div class="feature-icon">❤️</div>
+          <h4>Child-Centered</h4>
+          <p>Every design decision is made with children's development, joy, and learning style in mind.</p>
+        </div>
+
+        <div class="feature-item fade-in">
+          <div class="feature-icon">🌱</div>
+          <h4>Growth Mindset</h4>
+          <p>We believe in fostering curiosity, resilience, and the confidence that abilities can be developed through effort.</p>
+        </div>
+
+        <div class="feature-item fade-in">
+          <div class="feature-icon">✨</div>
+          <h4>Quality & Excellence</h4>
+          <p>We never compromise on quality—from design to printing to customer service.</p>
+        </div>
+
+        <div class="feature-item fade-in">
+          <div class="feature-icon">🌍</div>
+          <h4>Sustainability</h4>
+          <p>We're committed to eco-friendly practices and sustainable materials in all our operations.</p>
+        </div>
+
+        <div class="feature-item fade-in">
+          <div class="feature-icon">👥</div>
+          <h4>Community</h4>
+          <p>We're building a supportive community of educators and families committed to joyful learning.</p>
+        </div>
+
+        <div class="feature-item fade-in">
+          <div class="feature-icon">🚀</div>
+          <h4>Innovation</h4>
+          <p>We continuously innovate to bring fresh, engaging, and age-appropriate learning experiences.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== WHY CHOOSE US ==================== -->
+  <section class="section">
+    <div class="container">
+      <h2 class="text-center">Why Choose Miguel Busy Mind?</h2>
+      <div class="grid grid-2" style="margin-top: 3rem;">
+        <div class="fade-in">
+          <h4>🎓 Education-Based Design</h4>
+          <p>Our materials are developed by education experts and aligned with child development research. Every activity has a purpose and learning goal.</p>
+        </div>
+
+        <div class="fade-in">
+          <h4>🎨 Beautiful & Engaging</h4>
+          <p>Professional illustrations and thoughtful design make learning irresistible. Kids actually want to do these activities!</p>
+        </div>
+
+        <div class="fade-in">
+          <h4>📱 Screen-Free Promise</h4>
+          <p>In a world of endless screens, we provide a refreshing alternative that encourages real-world interaction and play.</p>
+        </div>
+
+        <div class="fade-in">
+          <h4>🌈 Ages 2-10 Coverage</h4>
+          <p>With our carefully curated collection, you'll find perfect materials for every stage of your child's development.</p>
+        </div>
+
+        <div class="fade-in">
+          <h4>💚 Eco-Friendly Options</h4>
+          <p>We offer sustainable, eco-friendly printing options so you can feel good about your purchase and its impact.</p>
+        </div>
+
+        <div class="fade-in">
+          <h4>🏆 Quality Guaranteed</h4>
+          <p>Every product goes through rigorous quality checks. We stand behind our work with a 100% satisfaction guarantee.</p>
+        </div>
+
+        <div class="fade-in">
+          <h4>👨‍👩‍👧‍👦 Parent & Teacher Approved</h4>
+          <p>Trusted by thousands of families and educators worldwide. Real families, real results, real testimonials.</p>
+        </div>
+
+        <div class="fade-in">
+          <h4>⚡ Instant & Quick Shipping</h4>
+          <p>Choose digital downloads for instant access or get beautifully printed products shipped quickly to your door.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MONTESSORI PHILOSOPHY ==================== -->
+  <section class="section section-gradient">
+    <div class="container">
+      <h2 class="text-center">Montessori Philosophy 🌿</h2>
+      <p class="text-center" style="max-width: 700px; margin: 0 auto 2rem; font-size: 1.1rem;">
+        Our materials are inspired by Maria Montessori's revolutionary approach to child development and education.
+      </p>
+
+      <div class="grid grid-3" style="margin-top: 3rem;">
+        <div class="card fade-in">
+          <div style="font-size: 2.5rem; text-align: center; margin-bottom: 1rem;">🎯</div>
+          <h4 style="text-align: center;">Self-Directed Learning</h4>
+          <p style="text-align: center;">Children choose activities based on their interests and development level, fostering independence and intrinsic motivation.</p>
+        </div>
+
+        <div class="card fade-in">
+          <div style="font-size: 2.5rem; text-align: center; margin-bottom: 1rem;">🧠</div>
+          <h4 style="text-align: center;">Hands-On Discovery</h4>
+          <p style="text-align: center;">Learning through manipulation and exploration engages the brain more deeply than passive instruction.</p>
+        </div>
+
+        <div class="card fade-in">
+          <div style="font-size: 2.5rem; text-align: center; margin-bottom: 1rem;">🌱</div>
+          <h4 style="text-align: center;">Respect for Development</h4>
+          <p style="text-align: center;">Activities are carefully matched to each child's developmental stage, ensuring engagement and success.</p>
+        </div>
+
+        <div class="card fade-in">
+          <div style="font-size: 2.5rem; text-align: center; margin-bottom: 1rem;">📖</div>
+          <h4 style="text-align: center;">Practical Life Skills</h4>
+          <p style="text-align: center;">Beyond academics, our materials build real-world skills, responsibility, and confidence.</p>
+        </div>
+
+        <div class="card fade-in">
+          <div style="font-size: 2.5rem; text-align: center; margin-bottom: 1rem;">🎨</div>
+          <h4 style="text-align: center;">Sensorial Exploration</h4>
+          <p style="text-align: center;">Multi-sensory activities enhance memory, understanding, and the joy of discovery.</p>
+        </div>
+
+        <div class="card fade-in">
+          <div style="font-size: 2.5rem; text-align: center; margin-bottom: 1rem;">✨</div>
+          <h4 style="text-align: center;">Joyful Learning</h4>
+          <p style="text-align: center;">When children are joyful, learning becomes natural, effortless, and deeply meaningful.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TESTIMONIALS ==================== -->
+  <section class="section section-light">
+    <div class="container">
+      <h2 class="text-center">What Our Community Says</h2>
+      <div class="grid grid-3" style="margin-top: 3rem;">
+        <div class="testimonial fade-in">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"As an educator for 20 years, I can confidently say that Miguel Busy Mind materials are among the best I've encountered. They genuinely support child development."</p>
+          <p class="testimonial-author">Mrs. Elizabeth Thompson, Preschool Director</p>
+        </div>
+
+        <div class="testimonial fade-in">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"We ditched screen time and started using these books. The transformation in our kids' engagement and creativity has been amazing. Thank you, Miguel Busy Mind!"</p>
+          <p class="testimonial-author">The Rodriguez Family</p>
+        </div>
+
+        <div class="testimonial fade-in">
+          <div class="stars">⭐⭐⭐⭐⭐</div>
+          <p class="testimonial-text">"The Montessori philosophy is clear in every design detail. My child feels proud and capable when completing these activities. Truly special!"</p>
+          <p class="testimonial-author">Jessica Park, Homeschooling Mom</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== CTA SECTION ==================== -->
+  <section class="section" style="background: linear-gradient(135deg, rgba(167, 216, 255, 0.2), rgba(184, 242, 194, 0.2));">
+    <div class="container text-center">
+      <h2>Join Our Learning Community 🚀</h2>
+      <p style="font-size: 1.1rem; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">
+        Discover why thousands of families trust Miguel Busy Mind for quality, joyful learning experiences.
+      </p>
+      <a href="products.html" class="btn btn-primary" style="font-size: 1.1rem;">Explore Products →</a>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-content">
+        <div class="footer-section">
+          <h4>🎨 Miguel Busy Mind</h4>
+          <p style="color: rgba(255, 255, 255, 0.7);">Creating joyful, screen-free learning experiences for curious young minds worldwide.</p>
+          <div class="social-icons">
+            <a href="#" title="Facebook">f</a>
+            <a href="#" title="Instagram">📷</a>
+            <a href="#" title="Pinterest">P</a>
+            <a href="#" title="Twitter">𝕏</a>
+          </div>
+        </div>
+
+        <div class="footer-section">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Customer Support</h4>
+          <ul>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#shipping">Shipping Info</a></li>
+            <li><a href="#returns">Returns</a></li>
+            <li><a href="#privacy">Privacy Policy</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-section">
+          <h4>Get in Touch</h4>
+          <p style="color: rgba(255, 255, 255, 0.7);">Email: hello@miguelbusymind.com</p>
+          <p style="color: rgba(255, 255, 255, 0.7);">Phone: (555) 123-4567</p>
+          <p style="color: rgba(255, 255, 255, 0.7);">Hours: Mon-Fri 9AM-6PM EST</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Miguel Busy Mind. All rights reserved. | <a href="#privacy">Privacy</a> | <a href="#terms">Terms</a></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== CART MODAL ==================== -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>🛒 Shopping Cart</h3>
+        <button class="modal-close">✕</button>
+      </div>
+      <div id="cartItems" style="max-height: 300px; overflow-y: auto; margin-bottom: 1rem;">
+        <p style="text-align: center; color: var(--light-text);">Your cart is empty. <a href="products.html" style="color: var(--pastel-blue);">Start shopping!</a></p>
+      </div>
+      <div style="background: var(--light-gray); padding: 1rem; border-radius: 10px; margin-bottom: 1rem;">
+        <div style="display: flex; justify-content: space-between; margin-bottom: 0.5rem;">
+          <span>Subtotal:</span>
+          <span id="cartTotal">$0.00</span>
+        </div>
+        <p style="font-size: 0.8rem; color: var(--light-text);">Shipping and taxes calculated at checkout.</p>
+      </div>
+      <button class="btn btn-primary" style="width: 100%; justify-content: center;">Proceed to Checkout →</button>
+      <button onclick="closeModal('cartModal')" class="btn btn-outline" style="width: 100%; justify-content: center; margin-top: 0.5rem;">Continue Shopping</button>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
